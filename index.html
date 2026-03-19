@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's that Animal</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+
+    <div class="container">
+
+      <!-- Title box -->
+      <div class="title-box">
+        <p>Welcome to the Interactive Reveal What's that Animal UI</p>
+      </div>
+
+      <!-- Subtitle box -->
+      <div class="subtitle-box">
+        <p>Click on the buttons below to reveal the animal images</p>
+      </div>
+
+      <!-- Animal cards row -->
+      <div class="cards-row">
+
+        <!-- CAT card -->
+        <div class="animal-card" id="cat-card">
+          <img src="./Assets/tabby-cat.jpg" alt="cat" id="cat-img" class="animal-img hidden" />
+          <button class="hide-btn hidden" id="cat-hide" onclick="hideAnimal('cat')">Hide Result</button>
+          <button class="reveal-btn" id="cat-reveal" onclick="revealAnimal('cat')">Reveal a CAT</button>
+        </div>
+
+        <!-- DOG card -->
+        <div class="animal-card" id="dog-card">
+          <img src="./Assets/dog.jpg" alt="dog" id="dog-img" class="animal-img hidden" />
+          <button class="hide-btn hidden" id="dog-hide" onclick="hideAnimal('dog')">Hide Result</button>
+          <button class="reveal-btn" id="dog-reveal" onclick="revealAnimal('dog')">Reveal a DOG</button>
+        </div>
+
+        <!-- COW card -->
+        <div class="animal-card" id="cow-card">
+          <img src="./Assets/cow.jpg" alt="cow" id="cow-img" class="animal-img hidden" />
+          <button class="hide-btn hidden" id="cow-hide" onclick="hideAnimal('cow')">Hide Result</button>
+          <button class="reveal-btn" id="cow-reveal" onclick="revealAnimal('cow')">Reveal a COW</button>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar: Reset + Counter -->
+      <div class="bottom-bar">
+        <button class="reset-btn" onclick="resetZoo()">Reset Zoo</button>
+        <h3>Animals on Screen: <span id="counter">0</span></h3>
+      </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
